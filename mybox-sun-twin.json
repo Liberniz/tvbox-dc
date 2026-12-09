@@ -1,5 +1,5 @@
 {
-  "spider": "https://aly2.tuchuangyun.top/autoupload/g1b6f/20261206/hbnQ/0X0/12060933.png;md5;eed94600331e52c853b7d62f621967c8",
+  "spider": "https://aly2.tuchuangyun.top/autoupload/g1b6f/20261208/W0ti/0X0/12081746.png;md5;32b8a984bb4b303504fcf552c76fbbfc",
   "sites": [
     {
       "key": "csp_Douban",
@@ -99,6 +99,17 @@
       "name": "猫眼资源",
       "type": 1,
       "api": "https://api.maoyanapi.top/api.php/provide/vod",
+      "playUrl": "",
+      "ext": "",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "yutu",
+      "name": "鱼兔资源",
+      "type": 1,
+      "api": "https://apiyutu.com/api.php/provide/vod",
       "playUrl": "",
       "ext": "",
       "searchable": 1,
@@ -1007,7 +1018,6 @@
       "type": 3,
       "ext": {
         "site": [
-          "https://www.whhyn.com",
           "https://www.zxfmj.com"
         ]
       }
@@ -1344,19 +1354,6 @@
       "changeable": 0,
       "style": {
         "type": "list"
-      }
-    },
-    {
-      "key": "童趣",
-      "name": "童趣 • 儿童",
-      "type": 3,
-      "api": "csp_TongQu",
-      "searchable": 1,
-      "quickSearch": 0,
-      "changeable": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 1.618
       }
     },
     {
