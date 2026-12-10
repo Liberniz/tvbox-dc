@@ -57,12 +57,12 @@
       "url": "https://raw.githubusercontent.com/guot55/YGBH/main/vip2.json"
     },
     {
-      "name": "摸鱼儿",
-      "url": "https://6800.kstore.vip/fish.json"
-    },
-    {
       "name": "noimank",
       "url": "https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json"
+    },
+    {
+      "name": "大嗷呜",
+      "url": "https://9763.kstore.vip/aowu.json"
     }
   ],
   "urls": [
@@ -123,12 +123,12 @@
       "name": "宝盒VIP"
     },
     {
-      "url": "https://6800.kstore.vip/fish.json",
-      "name": "摸鱼儿"
-    },
-    {
       "url": "https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json",
       "name": "noimank"
+    },
+    {
+      "url": "https://9763.kstore.vip/aowu.json",
+      "name": "大嗷呜"
     }
   ]
 }
