@@ -33,10 +33,6 @@
       "url": "https://raw.liucn.cc/box/m.json"
     },
     {
-      "name": "ls660飞猫",
-      "url": "https://www.ls660.com/TV/feimao.json"
-    },
-    {
       "name": "PG",
       "url": "https://www.252035.xyz/p/jsm.json"
     },
@@ -63,6 +59,10 @@
     {
       "name": "大嗷呜",
       "url": "https://9763.kstore.vip/aowu.json"
+    },
+    {
+      "name": "摸鱼儿",
+      "url": "https://6800.kstore.vip/fish.json"
     }
   ],
   "urls": [
@@ -99,10 +99,6 @@
       "name": "OK影视"
     },
     {
-      "url": "https://www.ls660.com/TV/feimao.json",
-      "name": "ls660飞猫"
-    },
-    {
       "url": "https://www.252035.xyz/p/jsm.json",
       "name": "PG"
     },
@@ -129,6 +125,10 @@
     {
       "url": "https://9763.kstore.vip/aowu.json",
       "name": "大嗷呜"
+    },
+    {
+      "url": "https://6800.kstore.vip/fish.json",
+      "name": "摸鱼儿"
     }
   ]
 }
